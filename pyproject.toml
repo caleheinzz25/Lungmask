@@ -1,0 +1,19 @@
+[project]
+name = "lungmask-generator"
+version = "0.1.0"
+description = "Lung mask and pneumonia ground truth generation from RSNA DICOM dataset"
+requires-python = ">=3.12"
+dependencies = [
+    "pydicom",
+    "numpy",
+    "Pillow",
+    "pandas",
+    "tqdm",
+    "lungmask",
+    "SimpleITK",
+    "scikit-image",
+    "matplotlib",
+    "torch",
+    "torchvision",
+    "torchxrayvision",
+]
